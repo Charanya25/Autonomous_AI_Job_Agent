@@ -8,6 +8,10 @@ An AI-powered job discovery and application-support platform built with Python, 
 
 The project automates several stages of a job-search workflow: collecting job listings, removing duplicates, filtering opportunities, scoring eligible jobs, preparing recruiter email drafts, tracking application-related information, and generating reports.
 
+## Project Demo Video
+
+[Watch the Autonomous AI Job Application Agent Demo](https://drive.google.com/file/d/1IBT5fQ8530Kd83eVi9FJ3nU2386utZmG/view?usp=drive_link)
+
 
 
 \## Project Objectives
