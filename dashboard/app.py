@@ -4,11 +4,12 @@ from pathlib import Path
 
 from flask import Flask, render_template_string, request, send_file
 
-from database.db_manager import DB_PATH
+from database.db_manager import DB_PATH, init_db
 from config.logging_config import LOG_FILE
 
 
 app = Flask(__name__)
+init_db()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
