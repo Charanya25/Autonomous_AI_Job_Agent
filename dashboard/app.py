@@ -1,4 +1,5 @@
-
+import os
+from seed_demo_data import seed_demo_data
 import sqlite3
 from pathlib import Path
 
@@ -9,7 +10,11 @@ from config.logging_config import LOG_FILE
 
 
 app = Flask(__name__)
+
 init_db()
+
+if os.getenv("SEED_DEMO_DATA", "").lower() == "true":
+    seed_demo_data()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
